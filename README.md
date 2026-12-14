@@ -41,3 +41,8 @@ clang++ -std=c++17 -O3 -pthread -Wall -Wextra -Werror search.cpp -o "$build/sear
 ```
 
 The three deterministic searches print the seeds used in `construct.py`. Without arguments, eight workers search for the two length-24 parents and print bases in `IXZY` notation. Scheduling can change which length-24 bases print first. The `extended` mode runs the broader triple-block trials at lengths 25–28.
+
+
+## Prior literature note on `[[25, 7, 6]]`
+
+Luo et al., *TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research* (arXiv:2611.07962, posted 2026-11-05, Sec. 5.5, Fig. 5, App. F.2, Fig. 13) previously published verified binary `[[25, 7, 6]]` stabilizer codes prior to this submission. Accordingly, our `[[25, 7, 6]]` code is reported as an independent $\mathbb{F}_4$-linear construction rather than a new world record, while the remaining **11 cells** (`[[17,5,5]]`, `[[20,7,5]]`, `[[21,8,5]]`, `[[23,10,5]]`, `[[24,4,7]]`, `[[24,7,6]]`, `[[24,8,6]]`, `[[25,8,6]]`, `[[27,6,7]]`, `[[27,10,6]]`, `[[28,7,7]]`) are new distance records relative to both the `rule1126` snapshot and prior literature.
